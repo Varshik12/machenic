@@ -1,0 +1,6 @@
+{
+  "name": "AutoMate Mechanic Suite",
+  "description": "A comprehensive car workshop management system for mechanics to track service records, manage car data, and streamline workshop branch operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
